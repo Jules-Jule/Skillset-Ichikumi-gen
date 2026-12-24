@@ -1,0 +1,7 @@
+# --- không push lên ---
+config.json
+runs/
+__pycache__/
+run_memory.jsonl
+báo cáo chuyển giao.txt
+handoff_code.txt
